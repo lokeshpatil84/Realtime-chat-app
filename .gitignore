@@ -1,0 +1,25 @@
+# Binaries
+/bin
+/bin/*
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build / vendor
+vendor/
+*.out
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# env / secrets
+.env
+.env.* 
+
+Add-Content .gitignore "terraform/.terraform/"
+Add-Content .gitignore "terraform.tfstate"
+Add-Content .gitignore "terraform.tfstate.backup"
